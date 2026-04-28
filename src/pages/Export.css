@@ -1,0 +1,54 @@
+.export-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.export-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  max-width: 900px;
+}
+
+.export-card {
+  text-align: center;
+}
+
+.export-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+.export-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bg-success-light {
+  background-color: #E8F4FA;
+}
+
+.bg-primary-lighten {
+  background-color: #E8F4FA;
+}
+
+.export-desc {
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  max-width: 250px;
+}
+
+.export-btn {
+  margin-top: auto;
+  width: 100%;
+  max-width: 200px;
+}
